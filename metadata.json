@@ -1,0 +1,6 @@
+{
+  "name": "The Fight Zone Egypt",
+  "description": "Premier boxing and fitness training facility in New Cairo, Egypt. Specializing in boxing technique, conditioning, athletic performance, and strength.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
